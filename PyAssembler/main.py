@@ -1,31 +1,23 @@
-from sys import argv
 from Assembler import Parser, SymbolTable
 from Translation import a_instruct,c_instruct
-def flag()->dict:
-    """Handles Flags"""
-    flags ={
-        'output':[],
-        'toAssembly':False
-        }
-    # ext = ['txt','o','out','hack']
 
-    if '-o' in argv:
-        i = argv.index('-o')
-        if '.' not in argv[i+1]:
-            raise Exception('No file specified')
-        else:
-            flags['output'].append(argv[i+1])
+import argparse
+from pathlib import Path
 
-    if '-a' in argv:
-        flags['toAssembly'] = True
-    
-    return flags
 
 def main():
-    file_list = [i for i in argv if i.endswith('.asm')]
-    flags = flag()
+    files = []
 
-    for file in file_list:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("file", type=Path)
+
+    args = parser.parse_args()
+
+    file_path = args.file.resolve()
+
+    files.append(file_path)
+
+    for file in files:
         # file = file
         table = SymbolTable()
 
@@ -40,10 +32,10 @@ def main():
             first_pass.advance()
         
         output_name = ''
-        if flags['output']:
-            e =2 # Do later
-        else:
-            output_name = file.split('/')[-1].split('.')[0]+'.hack'
+
+        output_name = f"{file_path.stem}.hack"
+
+        print(output_name)
         
         output = open(output_name, 'w')
 
