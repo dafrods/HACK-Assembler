@@ -1,6 +1,6 @@
 class Parser:
 
-    INSTRUCTIONS = ['A_INSTRUCTION', 'C_INSTRUCTION', 'L_INSTRUCTION']
+    INSTRUCTIONS = ['A_INSTRUCTION', 'C_INSTRUCTION', 'L_INSTRUCTION'] # Consider Enums
 
     def __init__(self,filename):
         self._file            = open(filename, 'r')
