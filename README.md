@@ -1,6 +1,6 @@
 # HACK-Assembler
-Assembler to the HACK Computer
-
+Assembler to the HACK Computer based on the NAND to Tetris Course.
+Implemented using a hand built parser.
 
 ### Usage
 
@@ -24,4 +24,12 @@ New code must follow pythonic `snake_case` convention except for classes, of whi
 
 Consider refactoring of code to follow new convention
 
+#### Known Issues
+
+Type checking errors in python implementation
+
+
+#### EX
+
+Lexer and using a parser generator
 
