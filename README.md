@@ -29,7 +29,7 @@ Consider refactoring of code to follow new convention
 Type checking errors in python implementation
 
 
-#### EX
+#### Future Developments
 
-Lexer and using a parser generator
+Replacing handwritten parser with a Lexer and Parser based on concrete theories. 
 
