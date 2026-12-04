@@ -4,7 +4,19 @@ Implemented using a hand built parser.
 
 ### Usage
 
-On the root directory with bash. run `make`
+On the root directory with bash. run `make` then use the `final_program` executable in the newly created `./build` folder:
+
+```bash
+final_program source.asm dest.hack
+```
+
+or
+
+Run python with the `python/main.py` file:
+
+```bash
+python3 ./python/main.py source.asm dest.hack
+```
 
 #### To Do
 
@@ -13,7 +25,7 @@ On the root directory with bash. run `make`
 - [ ] Add exception handling in file streams for both Python and C++
   - [ ] Python
   - [ ] C++
-- [ ] Moved C++ build system to CMake
+- [ ] Move C++ build system from makefiles to CMake
 - [ ] Add basic help flags for both Python and C++ Implementations
   - [ ] Python
   - [ ] C++
